@@ -1,0 +1,21 @@
+# SQLite databases (gerados em tempo de execução)
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+
+# Node / Next (cobertos pelo gitignore do frontend, mas reforçando)
+node_modules/
+.next/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
