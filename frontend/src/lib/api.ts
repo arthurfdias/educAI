@@ -16,7 +16,7 @@ export type ProjetosResponse = {
   tipos: string[];
 };
 
-const API_URL = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000";
+const API_URL = process.env.API_URL ?? "http://localhost:8000";
 
 export async function listarProjetos(params: {
   fonte?: string[];

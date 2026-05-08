@@ -24,3 +24,13 @@ A API sobe em `http://localhost:8000`. Documentação interativa em `/docs`.
 
 - `GET /api/health` — healthcheck.
 - `GET /api/projetos?fonte=&tipo=&limit=` — lista projetos com filtros e devolve também as opções disponíveis para os filtros.
+
+## Seed de exemplo
+
+Para popular o banco com 6 projetos fictícios e visualizar o painel sem rodar os scrapers:
+
+```bash
+python -m app.seed
+```
+
+O comando é idempotente: se o banco já tiver dados, nada é inserido.

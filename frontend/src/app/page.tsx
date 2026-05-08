@@ -50,7 +50,7 @@ export default async function Page({
           Não foi possível carregar os dados da API ({erro}). Verifique se o
           backend está rodando em{" "}
           <code className="font-mono">
-            {process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000"}
+            {process.env.API_URL ?? "http://localhost:8000"}
           </code>
           .
         </div>
